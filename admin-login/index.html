@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin login | Celebrations</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../luxe.css">
+  <link rel="stylesheet" href="../portraits.css">
+  <link rel="stylesheet" href="../royal.css">
+  <script src="../admin-auth.js" defer></script>
+</head>
+<body class="admin-login-page">
+  <nav class="showcase-nav" aria-label="Main navigation">
+    <a class="wordmark" href="../">Celebrations<span aria-hidden="true">✦</span></a>
+    <a href="../">← Invitation collection</a>
+  </nav>
+  <main class="admin-login">
+    <div class="invitation-ornament" aria-hidden="true"><span></span>❦<span></span></div>
+    <p class="eyebrow">Celebrations · Organiser access</p>
+    <h1>Welcome back.</h1>
+    <p>Enter any email address in a valid format and any password to try the guest dashboard and seating planner. No registration needed.</p>
+    <form id="admin-login-form">
+      <label for="admin-event">Event</label>
+      <select id="admin-event" name="event" required>
+        <option value="wedding">Isabella &amp; Gabriel · Wedding</option>
+        <option value="debut">Sophia · Debut</option>
+      </select>
+      <label for="admin-email">Email address</label>
+      <input id="admin-email" name="email" type="email" autocomplete="username" required>
+      <label for="admin-password">Password</label>
+      <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+      <p id="login-status" role="status" aria-live="polite"></p>
+      <button class="pill" type="submit" disabled>Sign in to demo</button>
+    </form>
+    <aside class="demo-login-details" aria-label="Demo sign-in details">
+      <strong>Try the demo</strong>
+      <p>Make up an email such as <code>planner@example.com</code> and a password of your choice.</p>
+      <p class="note">This browser-only login previews the admin experience. Use a made-up password.
+        Use fictional guest details. Your demo data stays in this browser, and the sign-in lasts for this tab’s session.</p>
+    </aside>
+    <noscript><p>Enable JavaScript to use the demo login.</p></noscript>
+  </main>
+</body>
+</html>

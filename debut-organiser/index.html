@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" class="admin-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organiser | Sophia at eighteen</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../luxe.css">
+  <link rel="stylesheet" href="../portraits.css">
+  <link rel="stylesheet" href="../royal.css">
+  <script src="../admin-auth.js" defer></script>
+  <script src="../guest-storage.js" defer></script>
+  <script src="../organiser.js" defer></script>
+</head>
+<body class="party organiser-page" data-event="debut">
+  <nav aria-label="Event navigation"><a href="../debut/">← Back to invitation</a><a href="../">Invitation collection</a><button type="button" id="admin-logout">Sign out</button></nav>
+  <noscript><p>Enable JavaScript and <a href="../admin-login/?event=debut">sign in to the demo</a> to open the organiser.</p></noscript>
+  <main>
+    <section class="organiser" id="organiser" aria-labelledby="organiser-title">
+  <h2 id="organiser-title" tabindex="-1">Sophia at eighteen · Guest list &amp; seating</h2>
+  <p>Demo data is saved in this browser when storage is available. Use the same browser and device to return to your guest list and seating plan. Clearing browser data removes your changes.</p>
+  <button type="button" id="reset-demo">Reset demo</button>
+  <p class="note">Reset restores this event’s sample guests and default floor plan.</p>
+  <div class="guest-list-actions" role="group" aria-label="Guest list exports">
+    <button type="button" id="export-guests">Export guest list (CSV)</button>
+    <button type="button" id="print-seating">Print seating list</button>
+  </div>
+  <p id="attendance-summary" class="attendance-summary" aria-live="polite"></p>
+  <p id="organiser-status" role="status"></p>
+  <div class="floor-heading"><h3>Floor plan</h3><button type="button" id="add-table">Add table</button></div>
+<p>Drag a guest onto a table, or select the guest and tap a table. Drag tables or the stage to move them. Drag the right or bottom edge of the floor to resize it.</p>
+<div class="seating-workspace"><aside aria-label="Guest list"><h4>Guest list</h4><div id="seating"></div><button id="unseat-guest" type="button" disabled>Unassign selected guest</button></aside><div><div class="floor-controls" role="group" aria-label="Floor size">
+  <label>Floor width (px) <input id="floor-width" type="number" min="360" max="3000" step="1"></label>
+  <label>Floor depth (px) <input id="floor-depth" type="number" min="360" max="3000" step="1"></label>
+  <button type="button" id="floor-reset">Reset floor size</button>
+</div>
+<div class="floor-scroll" tabindex="0" aria-label="Scrollable floor plan"><div id="floor-plan" class="floor-plan" aria-label="Venue floor plan">
+  <span class="floor-resize floor-resize-right" data-resize="width" aria-hidden="true"></span>
+  <span class="floor-resize floor-resize-bottom" data-resize="height" aria-hidden="true"></span>
+  <span class="floor-resize floor-resize-corner" data-resize="both" aria-hidden="true"></span>
+</div></div>
+<p class="chair-legend"><span class="chair-key occupied"></span> Occupied <span class="chair-key"></span> Available</p><div class="floor-controls">
+  <label>Selected item <select id="floor-item"></select></label>
+  <label id="floor-shape-field">Table shape <select id="floor-shape"><option value="round">Round</option><option value="square">Square</option><option value="rectangle">Rectangle</option></select></label>
+  <label id="floor-chair-field">Chairs at this table <input id="floor-chair-count" type="number" min="1" max="20" step="1" required></label>
+  <div class="orientation-controls" role="group" aria-label="Selected item orientation">
+    <button type="button" data-angle="90" aria-pressed="false">Portrait</button>
+    <button type="button" data-angle="0" aria-pressed="false">Landscape</button>
+  </div>
+  <label>Across (%) <input id="floor-x" type="number" min="0" max="100" step="1"></label>
+  <label>Down (%) <input id="floor-y" type="number" min="0" max="100" step="1"></label>
+</div>
+</div></div>
+</section>
+  </main>
+</body>
+</html>
